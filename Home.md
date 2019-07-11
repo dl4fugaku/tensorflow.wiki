@@ -2,7 +2,7 @@ Welcome to our DL4Fugaku-tensorflow wiki!
 
 ### ThunderX2 (oslo)
 - install instructions
-`
+```
 #guide: https://www.tensorflow.org/install/source#build_the_pip_package
 #try to not build in NFS, bazel will warn/complain
 
@@ -62,5 +62,5 @@ sed -i -e 's#import tensorflow as tf#import tensorflow.compat.v1 as tf#g' /home/
 sed -i -e '/import tensorflow.compat.v1 as tf/a tf.disable_eager_execution()' /home/jens/spack/opt/spack/linux-centos7-aarch64/gcc-4.8.5/py-keras-2.2.4-25l3nnkkonchnepoekiqu5kvkg4kxvvr/lib/python3.6/site-packages/keras/backend/tensorflow_backend.py
 sed -i -e 's#import tensorflow as tf#import tensorflow.compat.v1 as tf#g' /home/jens/spack/opt/spack/linux-centos7-aarch64/gcc-4.8.5/py-keras-2.2.4-25l3nnkkonchnepoekiqu5kvkg4kxvvr/lib/python3.6/site-packages/keras/optimizers.py
 #sed -i -e 's|from tensorflow.python.tools import module_util as _module_util|from tensorflow_core.python.tools import module_util as _module_util|g' ~/spack/opt/spack/linux-centos7-aarch64/gcc-4.8.5/python-3.6.8-lgjfyqfpa2iowgsds6upnyoguu7vuke4/lib/python3.6/site-packages/tensorflow_core/__init__.py
-`
+```
 - baseline performance
